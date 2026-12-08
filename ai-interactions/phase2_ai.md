@@ -7,6 +7,8 @@ All prompts were presented in german and for this document translated to english
 
 We first present a task description, findings and scripts from Phase 1 to the model to give it context. Then we let the LLM "loose". Meaning we just explained the scope, what we wanted to investigate and didn't retrict it to certain visualization types and in which we to approach our investigations.
 
+**Initial Prompt:** <!-- prettier-ignore -->*I'm working on an assignment for my “AI and Visualization” course. The assignment description is in “Assignment_Description.md.” Our team has chosen a task involving YOLO detections from drone images. A detailed description is in “selected_task.md.” In Results/Phase1/\*, you’ll find the YOLO detections from Phase 1 as CSV files. These come from /Phase1/no_ai.py, among other sources. In /Presentations, you’ll find Valinor_Phase1_Midpoint.pdf, which summarizes our results from Phase 1 for both the No_AI and AI teams. Be sure to familiarize yourself with these files, as well as the other files in the repo, to get a sense of the problem statements, our model selection, the scope of the investigation, and the results from Phase 1. Your goal will continue to be to support us on the AI team during Phase 2. Please provide me with a summary of your understanding so that I can make sure you’ve understood everything correctly.*
+
 ## Key interactions with Generative AI
 
 ### Check existing code
