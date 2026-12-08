@@ -1,0 +1,44 @@
+{
+  "seed": 0,
+  "holdout_sequences": [
+    "0000016",
+    "0000072",
+    "0000112",
+    "0000237",
+    "0000345",
+    "9999942",
+    "9999948",
+    "9999987",
+    "9999998"
+  ],
+  "images": {
+    "train": 5695,
+    "holdout": 776
+  },
+  "objects_per_class": {
+    "train": {
+      "person": 94140,
+      "bicycle": 8243,
+      "car": 149982,
+      "motorcycle": 26634,
+      "bus": 5697,
+      "truck": 11873
+    },
+    "holdout": {
+      "person": 12256,
+      "bicycle": 2237,
+      "car": 19840,
+      "motorcycle": 3013,
+      "bus": 229,
+      "truck": 1002
+    }
+  },
+  "ft_to_coco": [
+    0,
+    1,
+    2,
+    3,
+    5,
+    7
+  ]
+}

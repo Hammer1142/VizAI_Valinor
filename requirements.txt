@@ -1,0 +1,20 @@
+# Project environment "AI_and_Viz" (Python 3.11)
+#   conda create -n AI_and_Viz python=3.11
+#   conda activate AI_and_Viz
+#   pip install -r requirements.txt
+#   python -m ipykernel install --user --name AI_and_Viz --display-name "Python (AI_and_Viz)"
+ultralytics==8.4.228
+torch==2.15.0
+torchvision==0.29.2
+numpy==2.4.6
+pandas==3.1.2
+scipy
+matplotlib==3.11.2
+plotly==7.2.0
+opencv-python==5.1.0.95
+scikit-learn==1.9.1
+umap-learn==0.6.0
+pillow
+ipywidgets
+ipykernel
+jupyter
