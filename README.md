@@ -85,6 +85,7 @@ Data/
 ├── ai-interactions/                # Generative AI logs of the AI-aided pair
 │   ├── phase1_ai.md
 │   └── phase2_ai.md
+├── ai_reflection_final.md          # final AI reflection for Phase II
 ├── ai_reflection_midpoint.md       # AI reflection at the Phase I midpoint
 ├── ideas.MD, thoughts_and_problems.MD   # working notes
 │
