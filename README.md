@@ -78,7 +78,7 @@ Data/
 │
 ├── Results/
 │   ├── Phase1/                     # Phase I detections (CSV) and the human-only pair's qualitative notes
-│   └── Phase 2/                    # cached results of the AI-aided pair's notebook (CSV), occlusion example
+│   └── Phase 2/                    # cached results for both pairs
 │       ├── occlusion_examples/     # figures of occluded examples
 │       └── finetune/               # training curve, split, fine-tuned detections and head scores
 │
@@ -103,7 +103,7 @@ Data/
 | I | AI-aided | [`Phase1/ai_analysis.ipynb`](Phase1/ai_analysis.ipynb) | in the notebook, `Results/Phase1/ai_object_results.csv` |
 | I | Human-only | [`Phase1/no_ai.py`](Phase1/no_ai.py), [`Phase1/no_ai_analysis.ipynb`](Phase1/no_ai_analysis.ipynb) | `Results/Phase1/no_ai_detections_*.csv`, `Results/Phase1/no_ai.MD` |
 | II | AI-aided | [`Phase2/AI_pair.ipynb`](Phase2/AI_pair.ipynb), [`Phase2/build_object_table.py`](Phase2/build_object_table.py), [`Phase2/finetune.py`](Phase2/finetune.py) | `Results/Phase 2/` |
-| II | Human-only | *not yet in the repository* | – |
+| II | Human-only | [`Phase2/Human_pair.ipynb`](Phase2/Human_pair.ipynb) | `Results/Phase 2/` |
 
 ## Setup
 
