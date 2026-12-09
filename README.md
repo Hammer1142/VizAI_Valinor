@@ -68,8 +68,8 @@ Data/
 │   └── decisions.MD                # human-only pair: design decisions
 │
 ├── Phase2/                         # Phase II: what did the model learn?
-│   ├── AI_pair.ipynb               # AI-aided pair: head scores, activation maps, HiResCAM/Grad-CAM,
-│   ├── Human_pair.ipynb              # occlusion examples, fine-tuning evaluation (sections 0–5)
+│   ├── AI_pair.ipynb               # AI-aided pair: head scores, activation maps, HiResCAM/Grad-CAM, occlusion examples, fine-tuning 
+│   ├── Human_pair.ipynb            # human-only pair for phase 2
 │   ├── build_object_table.py       # AI-aided pair: object table and analysis samples used by the notebook
 │   └── finetune.py                 # AI-aided pair: fine-tuning on VisDrone-train
 │
