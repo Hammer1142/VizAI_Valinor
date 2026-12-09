@@ -1,0 +1,93 @@
+pair_index,category,fraction,status,detected,match_conf,match_iou
+30,Bicycle,0.25,Wrong class,False,0.25277480483055115,0.7419279981056909
+30,Bicycle,0.5,Missed,False,,
+91,Bus,0.25,Detected,True,0.26623839139938354,0.8649467892107996
+91,Bus,0.5,Detected,True,0.2858119010925293,0.8462060549872924
+92,Bus,0.25,Missed,False,,
+92,Bus,0.5,Missed,False,,
+93,Bus,0.25,Missed,False,,
+93,Bus,0.5,Missed,False,,
+94,Bus,0.25,Detected,True,0.15083616971969604,0.6354490374476224
+94,Bus,0.5,Detected,True,0.17979761958122253,0.6652708226512699
+95,Bus,0.25,Missed,False,,
+95,Bus,0.5,Missed,False,,
+31,Car,0.25,Detected,True,0.13053752481937408,0.5008275680055412
+31,Car,0.5,Detected,True,0.1466914415359497,0.5121366236345513
+32,Car,0.25,Detected,True,0.13348497450351715,0.8259216827535818
+32,Car,0.5,Missed,False,,
+33,Car,0.25,Missed,False,,
+33,Car,0.5,Missed,False,,
+34,Car,0.25,Detected,True,0.32799068093299866,0.6765700769691971
+34,Car,0.5,Missed,False,,
+35,Car,0.25,Wrong class,False,0.2922716736793518,0.8671905746366825
+35,Car,0.5,Wrong class,False,0.2950214147567749,0.8703250996728952
+36,Car,0.25,Missed,False,,
+36,Car,0.5,Missed,False,,
+37,Car,0.25,Detected,True,0.11580926179885864,0.756709024704549
+37,Car,0.5,Missed,False,,
+38,Car,0.25,Missed,False,,
+38,Car,0.5,Missed,False,,
+39,Car,0.25,Missed,False,,
+39,Car,0.5,Missed,False,,
+40,Car,0.25,Missed,False,,
+40,Car,0.5,Missed,False,,
+61,Motorcycle,0.25,Wrong class,False,0.2027653604745865,0.8762588333490356
+61,Motorcycle,0.5,Missed,False,,
+62,Motorcycle,0.25,Wrong class,False,0.15482035279273987,0.6330425616625501
+62,Motorcycle,0.5,Missed,False,,
+63,Motorcycle,0.25,Wrong class,False,0.1378224790096283,0.7346805794543003
+63,Motorcycle,0.5,Missed,False,,
+64,Motorcycle,0.25,Missed,False,,
+64,Motorcycle,0.5,Missed,False,,
+65,Motorcycle,0.25,Wrong class,False,0.321723610162735,0.5571499999137294
+65,Motorcycle,0.5,Wrong class,False,0.10058645904064178,0.5745895811951646
+66,Motorcycle,0.25,Missed,False,,
+66,Motorcycle,0.5,Missed,False,,
+67,Motorcycle,0.25,Detected,True,0.2754784822463989,0.7793409530503342
+67,Motorcycle,0.5,Detected,True,0.14965306222438812,0.5229381758176224
+68,Motorcycle,0.25,Missed,False,,
+68,Motorcycle,0.5,Missed,False,,
+69,Motorcycle,0.25,Detected,True,0.1828935146331787,0.6801094555440877
+69,Motorcycle,0.5,Missed,False,,
+70,Motorcycle,0.25,Missed,False,,
+70,Motorcycle,0.5,Missed,False,,
+0,Person,0.25,Detected,True,0.10708776861429214,0.6374874625542255
+0,Person,0.5,Missed,False,,
+1,Person,0.25,Detected,True,0.14472857117652893,0.6003548847337399
+1,Person,0.5,Missed,False,,
+2,Person,0.25,Missed,False,,
+2,Person,0.5,Missed,False,,
+3,Person,0.25,Detected,True,0.15162475407123566,0.5368707390792633
+3,Person,0.5,Detected,True,0.1228589415550232,0.5150738157404858
+4,Person,0.25,Missed,False,,
+4,Person,0.5,Missed,False,,
+5,Person,0.25,Detected,True,0.13642655313014984,0.7594947079671572
+5,Person,0.5,Missed,False,,
+6,Person,0.25,Detected,True,0.2680211067199707,0.7212729170828844
+6,Person,0.5,Missed,False,,
+7,Person,0.25,Missed,False,,
+7,Person,0.5,Missed,False,,
+8,Person,0.25,Detected,True,0.1988196074962616,0.8726521167843545
+8,Person,0.5,Detected,True,0.13671016693115234,0.866273011901808
+9,Person,0.25,Missed,False,,
+9,Person,0.5,Missed,False,,
+96,Truck,0.25,Missed,False,,
+96,Truck,0.5,Missed,False,,
+97,Truck,0.25,Detected,True,0.136749729514122,0.8738808742168962
+97,Truck,0.5,Missed,False,,
+98,Truck,0.25,Detected,True,0.16607186198234558,0.7129306468253249
+98,Truck,0.5,Detected,True,0.17268693447113037,0.503231047862103
+99,Truck,0.25,Missed,False,,
+99,Truck,0.5,Missed,False,,
+100,Truck,0.25,Detected,True,0.24478201568126678,0.9164356802103055
+100,Truck,0.5,Detected,True,0.2782711386680603,0.9541814425568211
+101,Truck,0.25,Missed,False,,
+101,Truck,0.5,Missed,False,,
+102,Truck,0.25,Detected,True,0.164228156208992,0.8749059864270147
+102,Truck,0.5,Missed,False,,
+103,Truck,0.25,Detected,True,0.16104495525360107,0.5534794267248418
+103,Truck,0.5,Missed,False,,
+104,Truck,0.25,Detected,True,0.4661043584346771,0.8623716661987355
+104,Truck,0.5,Detected,True,0.31111282110214233,0.8345451260005927
+105,Truck,0.25,Detected,True,0.13645336031913757,0.6296666122449841
+105,Truck,0.5,Missed,False,,

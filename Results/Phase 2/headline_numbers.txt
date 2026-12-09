@@ -1,0 +1,13 @@
+Pairs: 109 ({'Person': 30, 'Car': 30, 'Motorcycle': 30, 'Truck': 13, 'Bus': 5, 'Bicycle': 1})
+Failure patterns of missed objects: Low-confidence candidate 49 (45%), Overlapping other-class prediction 20 (18%), No overlapping candidate 19 (17%), Weakly localized candidate 18 (17%), NMS-sensitive candidate 3 (3%)
+context_blur: 12/109 missed objects rescued (11%, CI 6%-18%)
+context_flat: 14/109 missed objects rescued (13%, CI 8%-20%)
+contrast_boost: 13/109 missed objects rescued (12%, CI 7%-19%)
+context_blur: 76/109 detected objects lost (70%, CI 61%-78%)
+context_flat: 88/109 detected objects lost (81%, CI 72%-87%)
+contrast_boost: 17/109 detected objects lost (16%, CI 10%-24%)
+imgsz=1280: 46/109 missed rescued; 96/109 detected kept
+Layer 4.0: missed more similar to context in 75.0/109.0 pairs (Wilcoxon p=6.15e-06)
+Layer 16.0: missed more similar to context in 76.0/109.0 pairs (Wilcoxon p=1.85e-06)
+cam_enrichment: missed lower in 69/109 pairs, median 2.303 vs 1.377 (p=0.000111)
+local_score: missed lower in 80/109 pairs, median 0.202 vs 0.050 (p=6.31e-11)

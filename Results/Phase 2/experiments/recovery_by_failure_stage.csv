@@ -1,0 +1,16 @@
+method,failure_pattern,mean,sum,size
+context_blur,Low-confidence candidate,0.08163265306122448,4,49
+context_blur,NMS-sensitive candidate,0.3333333333333333,1,3
+context_blur,No overlapping candidate,0.10526315789473684,2,19
+context_blur,Overlapping other-class prediction,0.0,0,20
+context_blur,Weakly localized candidate,0.2777777777777778,5,18
+context_flat,Low-confidence candidate,0.1836734693877551,9,49
+context_flat,NMS-sensitive candidate,0.0,0,3
+context_flat,No overlapping candidate,0.05263157894736842,1,19
+context_flat,Overlapping other-class prediction,0.1,2,20
+context_flat,Weakly localized candidate,0.1111111111111111,2,18
+contrast_boost,Low-confidence candidate,0.2653061224489796,13,49
+contrast_boost,NMS-sensitive candidate,0.0,0,3
+contrast_boost,No overlapping candidate,0.0,0,19
+contrast_boost,Overlapping other-class prediction,0.0,0,20
+contrast_boost,Weakly localized candidate,0.0,0,18
